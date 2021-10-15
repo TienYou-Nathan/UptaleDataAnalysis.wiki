@@ -3,4 +3,4 @@ Welcome to the UptaleDataAnalysis wiki!
 # Table of contents
 - [How to](https://github.com/TienYou-Nathan/UptaleDataAnalysis/wiki/How-to)
 - Advanced
-- Developper
+- [Developper](https://github.com/TienYou-Nathan/UptaleDataAnalysis/wiki/Developper)
