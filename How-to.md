@@ -1,1 +1,1 @@
-# How to
+# Use the application
