@@ -1,6 +1,6 @@
 Welcome to the UptaleDataAnalysis wiki!
 
 # Table of contents
-- How to
+- [How to](https://github.com/TienYou-Nathan/UptaleDataAnalysis/wiki/How-to)
 - Advanced
 - Developper
